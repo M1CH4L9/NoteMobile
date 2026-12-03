@@ -15,7 +15,18 @@ An offline Markdown notebook for Android. Capture a thought, turn it into a chec
 
 Sakura uses petal motifs, Matcha uses leaves, and the cat themes carry their details from the notes list into the checklist editor. The app interface is in Polish.
 
-*Screenshot gallery planned: notes list, checklist editor and theme picker.*
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/notes.webp" width="210" alt="Notes list with a pinned note, search, and tags"><br>Notes list</td>
+    <td align="center"><img src="docs/screenshots/markdown.webp" width="210" alt="Markdown source with headings, emphasis, and the formatting toolbar"><br>Markdown editor</td>
+    <td align="center"><img src="docs/screenshots/checklist.webp" width="210" alt="Checklist with three completed tasks"><br>Checklist</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/themes.webp" width="210" alt="Appearance settings with light and dark theme previews"><br>Theme picker</td>
+    <td align="center"><img src="docs/screenshots/cat-theme.webp" width="210" alt="Kotek theme with pink paw-shaped checkmarks"><br>Kotek theme</td>
+    <td align="center"><img src="docs/screenshots/sakura.webp" width="210" alt="Sakura theme with pink petals behind the notes list"><br>Sakura theme</td>
+  </tr>
+</table>
 
 ## Run locally
 
