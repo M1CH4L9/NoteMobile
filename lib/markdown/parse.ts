@@ -3,7 +3,7 @@ import { splitFrontmatter } from '@/lib/markdown/frontmatter';
 const TASK_LINE = /^(\s*[-*]\s+)\[([ xX])\](\s+)(.*)$/;
 
 export function extractTitle(content: string, fallback = 'Bez tytułu') {
-  const lines = content.split('\n');
+  const lines = splitFrontmatter(content).body.split('\n');
 
   for (const line of lines) {
     const trimmed = line.trim();

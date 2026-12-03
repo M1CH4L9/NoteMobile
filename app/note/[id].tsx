@@ -213,7 +213,7 @@ export default function NoteEditorScreen() {
           setSaveState('idle');
           Alert.alert(
             'Błąd zapisu',
-            'Nie udało się zapisać notatki. Zrestartuj aplikację w Expo Go.',
+            'Nie udało się zapisać notatki. Uruchom aplikację ponownie.',
           );
         }
       }

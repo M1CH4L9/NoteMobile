@@ -34,10 +34,12 @@ function orderClause(sort: SortMode) {
 }
 
 function mapRow(row: Record<string, unknown>): Note {
+  const content = String(row.content);
+  const storedTitle = String(row.title);
   return {
     id: String(row.id),
-    title: String(row.title),
-    content: String(row.content),
+    title: storedTitle === '---' ? extractTitle(content, storedTitle) : storedTitle,
+    content,
     created_at: Number(row.created_at),
     updated_at: Number(row.updated_at),
     is_pinned: Number(row.is_pinned),
@@ -63,8 +65,12 @@ function remember<T extends Note>(note: T): T {
   return note;
 }
 
-function rememberAll(notes: Note[]) {
+function rememberRows(rows: Record<string, unknown>[], sort: SortMode) {
+  const notes = rows.map(mapRow);
   for (const note of notes) noteCache.set(note.id, note);
+  if (sort === 'alpha' && notes.some((note, index) => note.title !== rows[index].title)) {
+    return sortNotesInMemory(notes, sort);
+  }
   return notes;
 }
 
@@ -73,7 +79,7 @@ export async function getAllNotes(sort: SortMode = 'updated') {
     const rows = await db.getAllAsync<Record<string, unknown>>(
       `SELECT * FROM notes ORDER BY ${orderClause(sort)}`,
     );
-    return rememberAll(rows.map(mapRow));
+    return rememberRows(rows, sort);
   });
 }
 
@@ -205,6 +211,6 @@ export async function searchNotes(query: string, sort: SortMode = 'updated') {
        ORDER BY ${orderClause(sort)}`,
       [pattern, pattern],
     );
-    return rememberAll(rows.map(mapRow));
+    return rememberRows(rows, sort);
   });
 }
