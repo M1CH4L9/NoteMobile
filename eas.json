@@ -11,6 +11,15 @@
     "preview": {
       "distribution": "internal"
     },
+    "release-apk": {
+      "distribution": "internal",
+      "developmentClient": false,
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "remote",
+        "autoIncrement": "versionCode"
+      }
+    },
     "production": {
       "autoIncrement": true
     }

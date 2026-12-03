@@ -22,8 +22,8 @@ Sakura uses petal motifs, Matcha uses leaves, and the cat themes carry their det
 Use Node.js 22 LTS (22.13 or later) and npm. On an Android device or emulator, install the Android version of Expo Go for SDK 54 from the [Expo Go archive](https://expo.dev/go?sdkVersion=54&platform=android&device=true).
 
 ```sh
-git clone https://github.com/M1CH4L9/NoteMobile-public.git
-cd NoteMobile-public
+git clone https://github.com/M1CH4L9/NoteMobile.git
+cd NoteMobile
 npm ci
 npm start
 ```
