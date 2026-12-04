@@ -4,6 +4,12 @@
 
 An offline Markdown notebook for Android. Capture a thought, turn it into a checklist, and send a dated task to your calendar. Notes autosave to SQLite on your device.
 
+## Download for Android
+
+[Download NoteMobile v1.0.0 (APK)](https://github.com/M1CH4L9/NoteMobile/releases/download/v1.0.0/NoteMobile-v1.0.0.apk)
+
+Open the APK on your Android device to install NoteMobile++. The app runs offline without Expo Go or a development server.
+
 ## What you can do
 
 - **Write and find notes.** Format Markdown with the editor toolbar, search within a note, or find it later using tags, search and pinned notes.
